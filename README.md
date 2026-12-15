@@ -1,90 +1,91 @@
 # Red y servicios informáticos para una pequeña empresa
 
-## 1. Descripción del proyecto
+## 1. Nombre del proyecto
 
-Este proyecto consiste en diseñar y configurar una infraestructura informática para una pequeña empresa de aproximadamente 10 trabajadores. La solución se desarrollará en un entorno virtualizado, utilizando máquinas virtuales para simular los equipos y servidores que podría tener una empresa real.
+**Red y servicios informáticos para una pequeña empresa**
 
-El objetivo es disponer de una red organizada y segura en la que los trabajadores puedan acceder a los recursos y servicios necesarios para realizar su trabajo.
+Proyecto intermodular del ciclo formativo de grado superior de Administración de Sistemas Informáticos en Red (ASIR).
 
-## 2. Justificación
+## 2. Descripción
 
-Actualmente, incluso las pequeñas empresas necesitan una infraestructura informática que permita compartir información, administrar usuarios y mantener sus equipos y servicios funcionando correctamente.
+Este proyecto consiste en diseñar y configurar una infraestructura informática para una pequeña empresa de aproximadamente 10 trabajadores. La solución se desarrollará mediante máquinas virtuales, simulando una red empresarial en la que los usuarios puedan acceder a los recursos y servicios de forma organizada y segura.
 
-Con este proyecto quiero poner en práctica los conocimientos adquiridos durante el ciclo de ASIR, creando una infraestructura que integre diferentes servicios de red, administración de sistemas, seguridad, bases de datos y monitorización.
+Se configurará un servidor basado en Ubuntu Server y equipos cliente que utilizarán servicios de red, almacenamiento compartido, gestión de usuarios, bases de datos y monitorización.
 
-## 3. Objetivos
+## 3. Justificación
 
-- Diseñar una red informática para una pequeña empresa.
+Muchas pequeñas empresas necesitan una infraestructura informática que permita compartir archivos, administrar usuarios, mantener los servicios disponibles y controlar el acceso a sus recursos.
+
+Con este proyecto quiero aplicar los conocimientos adquiridos durante el ciclo ASIR y crear una infraestructura virtual que permita comprender cómo se organizan y administran los servicios informáticos de una pequeña empresa.
+
+## 4. Objetivos
+
+- Diseñar una red informática adaptada a una pequeña empresa.
 - Crear y configurar máquinas virtuales.
-- Instalar y administrar Ubuntu Server.
-- Configurar servicios DNS y DHCP.
-- Crear usuarios, grupos y permisos.
+- Configurar los servicios DNS y DHCP.
+- Administrar usuarios, grupos y permisos.
 - Configurar carpetas compartidas mediante Samba.
-- Aplicar medidas de seguridad mediante UFW.
+- Aplicar medidas básicas de seguridad mediante un firewall.
 - Instalar y configurar MariaDB.
 - Instalar y configurar Zabbix para monitorizar los equipos y servicios.
 - Configurar copias de seguridad y comprobar su restauración.
-- Documentar el proceso y los resultados obtenidos.
+- Documentar las configuraciones y pruebas realizadas.
 
-## 4. Tecnologías y herramientas
+## 5. Tecnologías
 
 - **VirtualBox:** virtualización de los equipos y servidores.
 - **Ubuntu Server:** sistema operativo del servidor.
-- **Ubuntu Desktop:** sistema operativo de los equipos cliente.
-- **DNS y DHCP:** resolución de nombres y asignación automática de direcciones IP.
-- **Samba:** compartición de archivos y administración de permisos.
+- **Ubuntu Desktop:** sistema operativo del equipo cliente.
+- **Samba:** compartición de archivos en red.
+- **DNS y DHCP:** resolución de nombres y asignación de direcciones IP.
 - **UFW:** configuración del cortafuegos.
 - **MariaDB:** sistema gestor de bases de datos.
-- **Zabbix:** monitorización de la infraestructura.
-- **Bash:** automatización de tareas.
+- **Zabbix:** monitorización de equipos y servicios.
+- **Bash:** creación de scripts de administración.
 - **rsync y cron:** realización y programación de copias de seguridad.
-- **Git y GitHub:** control de versiones y almacenamiento de la documentación.
+- **Git y GitHub:** control de versiones y almacenamiento del proyecto.
+- **Jira:** planificación y seguimiento de tareas.
 
-## 5. Funcionalidades principales
+## 6. Funcionalidades o características principales
 
-La infraestructura permitirá:
+- Organización de una red para una pequeña empresa.
+- Asignación de direcciones IP y resolución de nombres.
+- Gestión de usuarios, grupos y permisos.
+- Acceso a carpetas compartidas.
+- Protección de los servicios mediante reglas de firewall.
+- Almacenamiento y gestión de información mediante MariaDB.
+- Supervisión del estado de los equipos y servicios mediante Zabbix.
+- Realización y restauración de copias de seguridad.
 
-- Conectar los equipos de la empresa a una red virtual.
-- Asignar direcciones IP automáticamente.
-- Resolver nombres de equipos y servicios.
-- Compartir archivos entre usuarios autorizados.
-- Administrar usuarios, grupos y permisos.
-- Controlar el tráfico mediante un cortafuegos.
-- Almacenar información en MariaDB.
-- Supervisar el estado de los equipos y servicios mediante Zabbix.
-- Realizar copias de seguridad y recuperar información.
+## 7. Planificación
 
-## 6. Planificación
-
-El desarrollo se organizará en seis fases:
+El proyecto se organizará en seis fases:
 
 1. Planificación inicial.
 2. Análisis y diseño.
-3. Desarrollo e implementación.
+3. Implementación de la infraestructura.
 4. Pruebas y validación.
-5. Despliegue y puesta en marcha.
-6. Mantenimiento y soporte.
+5. Documentación y despliegue.
+6. Cierre del proyecto.
 
-Las tareas detalladas y su seguimiento se gestionarán mediante Jira.
+Las tareas se gestionarán mediante un tablero Kanban de Jira, donde se indicará su estado, estimación y dependencias.
 
-## 7. Estado actual del proyecto
+## 8. Estado actual del proyecto
 
-El proyecto se encuentra en fase de planificación y organización. Se está definiendo la arquitectura de la infraestructura, la distribución de las tareas y las herramientas que se utilizarán durante su desarrollo.
+**Estado:** planificación y diseño inicial.
 
-Este apartado se actualizará conforme avance el proyecto.
+En esta fase estoy organizando las tareas, definiendo la arquitectura de la infraestructura y preparando las herramientas que utilizaré para desarrollar y documentar el proyecto.
 
-## 8. Diseño técnico
+Este apartado se actualizará conforme avance la implementación.
 
-En la carpeta `docs/diagramas/` se incluirán los diagramas de red, arquitectura de la infraestructura y modelo de base de datos.
+## 9. Diseño técnico
 
-En la carpeta `docs/especificacion-tecnica/` se incluirá la descripción de los componentes y sus configuraciones previstas.
+La infraestructura se desarrollará en un entorno virtualizado con VirtualBox. Se utilizará un servidor Ubuntu Server para alojar los servicios principales y un equipo cliente Ubuntu Desktop para realizar las pruebas de acceso y funcionamiento.
 
-## 9. Enlaces del proyecto
+La arquitectura incluirá servicios de red, Samba, MariaDB y Zabbix. Los diagramas y la documentación técnica estarán disponibles en la carpeta `docs/diagramas/` de este repositorio.
+
+## 10. Enlaces
 
 - **Repositorio GitHub:** https://github.com/ainhoacalzado/Red-y-Servicios-Inform-ticos-para-una-Peque-a-Empresa
-- **Tablero Jira:** https://ainhoacalzado.atlassian.net/jira/software/projects/KAN/boards/1?filter=&groupBy=none&atlOrigin=eyJpIjoiZGU4MTkxNDcwZGRjNDYyOWI4ZjUyMjkzNzNkNTE1ZmYiLCJwIjoiaiJ9
-- **Página web GitHub Pages:** [Añadir aquí la URL cuando esté publicada]
-
-## 10. Autora
-
-Proyecto individual realizado como parte del ciclo formativo de Grado Superior de Administración de Sistemas Informáticos en Red (ASIR).
+- **Tablero Jira:** https://ainhoacalzado.atlassian.net/jira/software/projects/KAN/boards/1
+- **Página web del proyecto:** se añadirá cuando esté publicada mediante GitHub Pages.
