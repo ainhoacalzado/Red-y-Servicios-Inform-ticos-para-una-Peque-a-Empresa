@@ -4,31 +4,126 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Red y servicios informáticos</title>
+    <title>Red y servicios informáticos para una pequeña empresa</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>Red y servicios informáticos para una pequeña empresa</h1>
-        <p>Proyecto Intermodular de ASIR</p>
-    </header>
 
-    <main>
-        <h2>Descripción del proyecto</h2>
+<header class="hero">
+    <nav>
+        <span class="logo">ASIR | Proyecto Intermodular</span>
+        <a href="#proyecto">Proyecto</a>
+        <a href="#objetivos">Objetivos</a>
+        <a href="#tecnologias">Tecnologías</a>
+        <a href="#enlaces">Enlaces</a>
+    </nav>
+
+    <div class="hero-content">
+        <p class="tag">ADMINISTRACIÓN DE SISTEMAS INFORMÁTICOS EN RED</p>
+        <h1>Red y servicios informáticos para una pequeña empresa</h1>
+        <p>
+            Diseño y configuración de una infraestructura informática
+            virtualizada, organizada y segura para una pequeña empresa.
+        </p>
+        <a class="button" href="#proyecto">Conocer el proyecto</a>
+    </div>
+</header>
+
+<main>
+    <section id="proyecto">
+        <h2>¿En qué consiste el proyecto?</h2>
         <p>
             Este proyecto consiste en diseñar y configurar una infraestructura
-            informática para una pequeña empresa de aproximadamente 10 trabajadores.
+            informática para una pequeña empresa de aproximadamente 10
+            trabajadores. Se utilizarán máquinas virtuales para simular una
+            red empresarial y desplegar diferentes servicios de administración
+            de sistemas.
         </p>
+        <p>
+            El objetivo es que los usuarios puedan acceder a los recursos
+            compartidos y servicios de red de forma organizada, controlada
+            y segura.
+        </p>
+    </section>
 
-        <h2>Servicios previstos</h2>
-        <ul>
-            <li>DNS y DHCP</li>
-            <li>Samba y gestión de usuarios</li>
-            <li>Seguridad mediante UFW</li>
-            <li>MariaDB</li>
-            <li>Monitorización con Zabbix</li>
-            <li>Copias de seguridad</li>
-        </ul>
-    </main>
+    <section id="objetivos" class="soft">
+        <h2>Objetivos principales</h2>
+        <div class="cards">
+            <article>
+                <h3>Red y conectividad</h3>
+                <p>Diseñar la red y configurar las direcciones IP, DNS y DHCP.</p>
+            </article>
+            <article>
+                <h3>Usuarios y archivos</h3>
+                <p>Gestionar usuarios, grupos, permisos y carpetas compartidas con Samba.</p>
+            </article>
+            <article>
+                <h3>Seguridad</h3>
+                <p>Aplicar reglas de firewall y controlar el acceso a los servicios.</p>
+            </article>
+            <article>
+                <h3>Bases de datos</h3>
+                <p>Instalar y configurar MariaDB para almacenar información.</p>
+            </article>
+            <article>
+                <h3>Monitorización</h3>
+                <p>Utilizar Zabbix para supervisar equipos y servicios.</p>
+            </article>
+            <article>
+                <h3>Copias de seguridad</h3>
+                <p>Programar copias y comprobar que pueden restaurarse.</p>
+            </article>
+        </div>
+    </section>
+
+    <section id="tecnologias">
+        <h2>Tecnologías utilizadas</h2>
+        <div class="tags">
+            <span>VirtualBox</span>
+            <span>Ubuntu Server</span>
+            <span>Ubuntu Desktop</span>
+            <span>Samba</span>
+            <span>DNS</span>
+            <span>DHCP</span>
+            <span>UFW</span>
+            <span>MariaDB</span>
+            <span>Zabbix</span>
+            <span>Bash</span>
+            <span>rsync</span>
+            <span>cron</span>
+            <span>GitHub</span>
+            <span>Jira</span>
+        </div>
+    </section>
+
+    <section id="estado" class="soft">
+        <h2>Estado actual</h2>
+        <p>
+            El proyecto se encuentra en la fase de planificación y diseño
+            inicial. Se están definiendo las tareas, los recursos, la
+            arquitectura de red y los servicios que se implementarán.
+        </p>
+        <p>
+            Este apartado se actualizará conforme avance el desarrollo
+            y se completen las pruebas.
+        </p>
+    </section>
+
+    <section id="enlaces">
+        <h2>Recursos del proyecto</h2>
+        <div class="links">
+            <a href="https://github.com/ainhoacalzado/Red-y-Servicios-Inform-ticos-para-una-Peque-a-Empresa"
+               target="_blank" rel="noopener noreferrer">Repositorio de GitHub</a>
+
+            <a href="https://ainhoacalzado.atlassian.net/jira/software/projects/KAN/boards/1"
+               target="_blank" rel="noopener noreferrer">Tablero de Jira</a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>Proyecto Intermodular ASIR · Red y servicios informáticos para una pequeña empresa</p>
+</footer>
+
 </body>
 </html>
