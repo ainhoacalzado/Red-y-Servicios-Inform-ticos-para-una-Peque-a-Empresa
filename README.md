@@ -87,5 +87,5 @@ La arquitectura incluirá servicios de red, Samba, MariaDB y Zabbix. Los diagram
 ## 10. Enlaces
 
 - **Repositorio GitHub:** https://github.com/ainhoacalzado/Red-y-Servicios-Inform-ticos-para-una-Peque-a-Empresa
-- **Tablero Jira:** https://ainhoacalzado.atlassian.net/jira/software/projects/KAN/boards/1
+- **Tablero Jira:** https://ainhoacalzado.atlassian.net/jira/software/projects/KAN/boards/1?filter=&groupBy=none&atlOrigin=eyJpIjoiNjc4Y2E0YWRkNzhkNDYwN2JiZDY2ZjU0YmNlMzg3MmYiLCJwIjoiaiJ9
 - **Página web del proyecto:** se añadirá cuando esté publicada mediante GitHub Pages.
